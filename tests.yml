@@ -1,4 +1,4 @@
 repo_owner: mohitomarrie
-kittygram_domain: https://localhost:9000
-taski_domain: https://localhost:8000
+kittygram_domain: kittygram.example.com
+taski_domain: taski.example.com
 dockerhub_username: paramarie
